@@ -1,0 +1,738 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* navbar */
+
+.navbar{
+    justify-content: space-around;
+    
+}
+.nav-bg{
+    background-color:#0c1127;
+    
+}
+
+.nav-link{
+    color: white!important;
+    padding: 0 40px!important;
+
+}
+.left img{
+    width: 120px;
+    
+}
+
+/* banner */
+
+.banner{
+    background-image: url("Fox University/banner.jpg");
+    height: 560px;
+    background-size: cover;
+    color: white;
+    
+}
+.contact-btn{
+    border-radius: 20px!important;
+    color: white!important;
+    font-weight: 450px!important;
+    background-color: #fd5e00!important;
+    border: none!important;
+}
+
+.box{
+    padding-left: 14%;
+    
+    
+}
+
+.box p{
+    padding-left: 20px 0!important;
+    
+}
+
+/* blocks */
+.bg-orange,.bg-blue{
+    text-align: center;
+    color: white;
+}
+.bg-orange{
+    background-color: #fd5e00;
+}
+.bg-blue{
+    background-color: #0c1127;
+}
+
+.blocks p{
+    padding: 8px;
+    padding-bottom: 16px;
+}
+
+.blocks h5{
+    padding-top: 16px;
+}
+
+.blocks i{
+    font-size: 30px;
+    padding-top: 38px;
+    padding-bottom: 12px;
+}
+
+/* offer */
+.offer-img{
+    height: 440px;
+    
+}
+
+.logo-wrap{
+    background-color: #fd5e00;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+}
+
+.features-row h6{
+    font-weight: 500;
+}
+
+.features-row p{
+    font-weight: 400;
+    color: grey;
+}
+
+.offer-mainrow h4{
+    margin-top: 20px;
+
+}
+
+.mainrow-p{
+    padding: 16px 0;
+    color: grey;
+}
+
+.mainrow-left{
+    padding-right: 24px;
+}
+.he1{
+    padding-bottom: 10px;
+}
+
+/* courses */
+
+.texts small{
+    color: grey;
+}
+
+/* form */
+
+#request{
+    background-image: url("Fox University/request.jpg");
+    height: 480px;
+    background-size: cover;
+    color: white;
+    display: flex;
+    align-items: end;
+    
+}
+
+.form-box{
+    width: 480px;
+    margin-left: auto;
+}
+
+#request input,#request select,#request textarea{
+    background: none;
+    color: white;
+    border: none;
+    border-bottom: 1px solid white;
+    padding-top: 1px 0;
+    padding-bottom: 10px;
+    width: 100%;
+
+}
+
+option{
+    color: black;
+}
+
+#request ::placeholder{
+    color: white;
+}
+
+.req-btn{
+    width: 100%;
+    
+}
+.req1{
+    padding-top: 22px;
+}
+
+#request input,#request select,#request textarea, option:focus{
+    outline: 0;
+
+}
+
+/* subscription */
+#subscribe{
+    background-color: #0c1127;
+    color: white;
+}
+
+li{
+    list-style-type: none;
+    padding-bottom: 12px;
+}
+
+li i{
+    padding-right: 5px!important;
+}
+
+.sub-form{
+    display: flex;
+}
+
+.sub-btn{
+    border-radius: 0!important;
+    border-top-right-radius: 2px!important;
+    border-end-end-radius: 2px!important;
+    height: 34px;
+    padding: 4px 0.8rem!important;
+    margin-left: -4px;
+    margin-top: 16px;
+
+}
+.form-box2{
+    height: 34px!important;
+    
+}
+
+.form-control{
+margin-top: 16px!important;
+height: 34px!important;
+
+}
+
+.line{
+    width: 24px!important;
+    height: 2px!important;
+    background-color: #fd5e00!important;
+    border-radius: 4px!important;
+    margin-top: 12px 0!important;
+    margin-bottom: 12px!important;
+}
+
+/* footer */
+
+footer{
+    background-color: #111111 !important;
+    color:grey!important;
+    padding:12px 0!important;
+    font-weight: 400!important;
+}
+
+span{
+    color: #dcac16!important;
+}
+
+footer p{
+    margin-bottom: 0;
+}
+
+@media screen and (min-width: 320px) and (max-width:767px){
+    body{
+    width: 100vh;
+}
+    
+
+    header{
+        width:763px;
+    }
+
+    .left img{
+        width: 210px;
+    }
+
+    .right{
+        background-color: crimson;
+        font-size: 30px;
+    }
+
+    .banner1{
+        width: 763px;
+        background-size: contain;
+    }
+
+    .firsth{
+        font-size: 50px;
+
+    }
+    .firstp{
+        font-size: 35px;
+
+    }
+    .contact-btn{
+        font-size: 35px !important;
+    }
+
+    .blocks1{
+        width: 763px;
+        font-size: 40px;
+    }
+    .blocks i{
+        font-size: 60px;
+    }
+
+    .secondh{
+        font-size: 50px;
+    }
+
+    .offer1{
+        width: 763px;
+        text-align: -webkit-center;
+    }
+
+      .thirdh{
+        font-size: 70px;
+
+    }
+    .mainrow-p{
+        font-size: 39px;
+
+    }
+
+    .fourthh{
+        font-size: 50px;
+    }
+    .fourthp{
+        font-size: 45px;
+    }
+
+    .logo-wrap{
+        height: 100px;
+        width: 100px;
+    }
+
+    .logo-wrap i{
+        font-size: 62px;
+    }
+
+    .offer-img{
+        height: 950px;
+    }
+
+     .courses1{
+        width: 763px;
+    }
+
+    .fifthh{
+        font-size: 50px;
+    }
+    .fifthp{
+        font-size: 45px;
+        text-align: center;
+    }
+
+    .img1{
+        height:fit-content;
+        
+    }
+
+    #request{
+        width: 763px;
+
+    }
+    #subscribe{
+        width: 763px;
+    }
+    footer{
+        width: 763px;
+    }
+
+     .sixthh{
+        font-size: 50px;
+        
+    }
+    .sixthp{
+        font-size: 45px;
+        
+    }
+  
+
+    .texts{
+        text-align: center;
+    }
+    #request{
+        height: auto;
+    }
+
+      .seventhh{
+        font-size: 50px;
+        
+    }
+    .seventhp{
+        font-size: 28px;
+        
+    }
+
+    .firsti{
+        font-size: 30px;
+    }
+
+    #subscribe{
+        text-align: -webkit-center;
+        font-size: 42px;
+    }
+
+    .lastimg{
+        width: 200px;
+    }
+
+        .lasth{
+        font-size: 50px;
+        
+    }
+    .lastp{
+        font-size: 37px;
+        
+    }
+
+    ul li i{
+        font-size: 45px;
+    }
+
+    .sub-form input{
+
+        font-size: 50px;
+
+    }
+
+    
+
+    footer{
+        padding-top: 20px !important;
+        text-align: center;
+        font-size: 30px;
+    }
+
+    .form-box2{
+        height: 150px!important;
+    }
+
+    .sub-form{
+        display: inline;
+    }
+
+   .sub-btn{
+
+    height: 54px !important;
+    padding: 0px 8.8rem !important;
+    
+    margin-left: -4px !important;
+    margin-top: 16px !important;
+    font-size: 40px !important;
+
+    }
+
+    footer p{
+        font-size: 33px;
+    }
+
+}
+
+
+@media screen and (min-width: 768px) and (max-width:991px){
+
+    body{
+    width: fit-content;
+}
+    
+
+    header{
+        width:1087px;
+    }
+
+    .left img{
+        width: 210px;
+    }
+
+    .right{
+        background-color: crimson;
+        font-size: 30px;
+    }
+
+    .banner1{
+        
+        background-size: contain;
+    }
+
+    .firsth{
+        font-size: 50px;
+
+    }
+    .firstp{
+        font-size: 35px;
+
+    }
+    .contact-btn{
+        font-size: 21px !important;
+    }
+
+    .blocks1{
+        
+        font-size: 30px;
+    }
+    .blocks i{
+        font-size: 60px;
+    }
+
+    .secondh{
+        font-size: 50px;
+    }
+
+    /* /* .offer1{
+        
+        text-align: -webkit-center;
+    } */
+
+      .thirdh{
+        font-size: 70px;
+
+    }
+    .mainrow-p{
+        font-size: 39px;
+
+    }
+
+    .fourthh{
+        font-size: 50px;
+    }
+    .fourthp{
+        font-size: 45px;
+    }
+
+    .logo-wrap{
+        height: 100px;
+        width: 100px;
+    }
+
+    .logo-wrap i{
+        font-size: 62px;
+    }
+
+    /* .offer-img{
+        height: 950px;
+    } */
+
+  
+
+     .courses1{
+        
+    }
+
+    .fifthh{
+        font-size: 50px;
+    }
+    .fifthp{
+        font-size: 45px;
+        text-align: center;
+    }
+
+    .img1{
+        height:fit-content;
+        
+    }
+
+    #request{
+        height:auto;
+        width: auto;
+
+    }
+    #subscribe{
+        
+    }
+    footer{
+        
+    }
+
+     .sixthh{
+        font-size: 50px;
+        
+    }
+    .sixthp{
+        font-size: 45px;
+        
+    }
+  
+
+    .texts{
+        text-align: center;
+    }
+    #request{
+        height: auto;
+    }
+
+      .seventhh{
+        font-size: 50px;
+        
+    }
+    .seventhp{
+        font-size: 28px;
+        
+    }
+
+    .firsti{
+        font-size: 19px;
+    }
+
+    #subscribe{
+        text-align: -webkit-center;
+        font-size: 42px;
+    }
+
+    .lastimg{
+        width: 200px;
+    }
+
+        .lasth{
+        font-size: 50px;
+        
+    }
+    .lastp{
+        font-size: 37px;
+        
+    }
+
+    ul li i{
+        font-size: 45px;
+    }
+
+    .sub-form input{
+
+        font-size: 50px;
+
+    }
+
+    
+
+    footer{
+        padding-top: 20px !important;
+        text-align: center;
+        font-size: 30px;
+    }
+
+    .form-box2{
+        height: 150px!important;
+    }
+
+    .sub-form{
+        display: inline;
+    }
+
+   .sub-btn{
+
+    height: 54px !important;
+    padding: 0px 8.8rem !important;
+    
+    margin-left: -4px !important;
+    margin-top: 16px !important;
+    font-size: 40px !important;
+
+    }
+
+    footer p{
+        font-size: 33px;
+    }
+
+ 
+
+  .offer-mainrow {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .mainrow-left {
+    margin-bottom: 30px;
+    text-align: center;
+  }
+
+  .inner-row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .he1 {
+    margin-bottom: 30px;
+  }
+
+  .features-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+  }
+
+  .logo-wrap {
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-self: center;
+  }
+
+  .offer-img {
+    width: 100%;
+    height: auto;
+    
+  }
+
+  .thirdh {
+    font-size: xx-large;
+  }
+
+  .mainrow-p {
+    font-size: x-large;
+  }
+
+  .fourthh {
+    font-size: 40px;
+  }
+
+  .fourthp {
+    font-size: 29px;
+  }
+
+  .logo-wrap {
+    height: 80px;
+    width: 80px;
+  }
+
+  .logo-wrap i {
+    font-size: 40px;
+  }
+
+
+.offer-img {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+}
+
+/* Optional: If you want to adjust image width only on screens >= 992px */
+@media (min-width: 992px) {
+  .offer-img {
+    max-width: 450px;
+  }
+}
+}
+
